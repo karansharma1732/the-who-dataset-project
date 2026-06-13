@@ -1,0 +1,6 @@
+# Core pipeline
+pdfplumber>=0.11
+
+# Optional: only needed if you regenerate stats with pandas instead of the
+# dependency-free stdlib path in src/03_make_stats.py
+# pandas>=2.0

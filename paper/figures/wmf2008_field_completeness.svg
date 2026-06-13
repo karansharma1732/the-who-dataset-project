@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<rect width="760" height="300" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Field completeness - WMF 2008 (general)</text>
+<text x="312" y="65" text-anchor="end">description</text>
+<rect x="320" y="50" width="226.5" height="22" fill="#e07a5f"/>
+<text x="551.5" y="65">59.6</text>
+<text x="312" y="95" text-anchor="end">contraindications</text>
+<rect x="320" y="80" width="285.4" height="22" fill="#e07a5f"/>
+<text x="610.4" y="95">75.1</text>
+<text x="312" y="125" text-anchor="end">dose</text>
+<rect x="320" y="110" width="336.7" height="22" fill="#e07a5f"/>
+<text x="661.7" y="125">88.6</text>
+<text x="312" y="155" text-anchor="end">precautions</text>
+<rect x="320" y="140" width="366.3" height="22" fill="#e07a5f"/>
+<text x="691.3" y="155">96.4</text>
+<text x="312" y="185" text-anchor="end">adverse_effects</text>
+<rect x="320" y="170" width="368.6" height="22" fill="#e07a5f"/>
+<text x="693.6" y="185">97.0</text>
+<text x="312" y="215" text-anchor="end">dosage_forms</text>
+<rect x="320" y="200" width="380.0" height="22" fill="#e07a5f"/>
+<text x="705.0" y="215">100.0</text>
+<text x="312" y="245" text-anchor="end">uses</text>
+<rect x="320" y="230" width="380.0" height="22" fill="#e07a5f"/>
+<text x="705.0" y="245">100.0</text>
+<text x="510" y="290" text-anchor="middle">% of monographs with field populated</text>
+</svg>

@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite both this work and the original WHO source publication."
+title: "Structured, Machine-Readable Datasets of the WHO Model Formularies (2008 general and 2010 children)"
+type: dataset
+authors:
+  - family-names: "[Surname]"
+    given-names: "[Given name]"
+    email: "dheeraj.sonkhla15@gmail.com"
+keywords:
+  - essential medicines
+  - paediatric pharmacology
+  - WHO model formulary
+  - clinical NLP
+  - ATC classification
+  - dataset
+version: "1.0.0"
+date-released: "2026-06-13"
+license: CC-BY-NC-SA-3.0-IGO
+license-url: "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/"
+abstract: >
+  Structured, machine-readable datasets of the WHO Model Formulary for Children
+  2010 (310 monographs) and the WHO Model Formulary 2008 (334 monographs), each
+  monograph decomposed into fields (name, ATC code where present, WHO
+  section/subsection, dosage forms, and narrative clinical fields), produced by a
+  reproducible rule-based extraction pipeline. The datasets are adaptations of
+  WHO works and are distributed under CC BY-NC-SA 3.0 IGO (ShareAlike); the
+  original extraction code is separately MIT-licensed. See docs/COPYRIGHT.md and
+  NOTICE.
+references:
+  - type: book
+    title: "WHO Model Formulary for Children 2010"
+    authors:
+      - name: "World Health Organization"
+    year: 2010
+    isbn: "978-92-4-159932-0"
+    publisher:
+      name: "World Health Organization"
+    url: "https://iris.who.int/handle/10665/44309"
+    notes: "Source publication. Licence: CC BY-NC-SA 3.0 IGO."
+  - type: book
+    title: "WHO Model Formulary 2008"
+    authors:
+      - name: "World Health Organization"
+    year: 2009
+    isbn: "978-92-4-154765-9"
+    publisher:
+      name: "World Health Organization"
+    url: "https://www.who.int/publications/i/item/9789241547659"
+    notes: "Source publication. Licence: CC BY-NC-SA 3.0 IGO."

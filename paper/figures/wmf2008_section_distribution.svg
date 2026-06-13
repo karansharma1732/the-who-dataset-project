@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="870" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<rect width="760" height="870" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Monographs per WHO section - WMF 2008 (general)</text>
+<text x="312" y="65" text-anchor="end">Blood products and plasma substitutes</text>
+<rect x="320" y="50" width="3.6" height="22" fill="#2a6f97"/>
+<text x="328.6" y="65">1</text>
+<text x="312" y="95" text-anchor="end">Antiparkinsonism medicines</text>
+<rect x="320" y="80" width="7.2" height="22" fill="#2a6f97"/>
+<text x="332.2" y="95">2</text>
+<text x="312" y="125" text-anchor="end">Antimigraine medicines</text>
+<rect x="320" y="110" width="10.8" height="22" fill="#2a6f97"/>
+<text x="335.8" y="125">3</text>
+<text x="312" y="155" text-anchor="end">Oxytocics and antioxytocics</text>
+<rect x="320" y="140" width="14.3" height="22" fill="#2a6f97"/>
+<text x="339.3" y="155">4</text>
+<text x="312" y="185" text-anchor="end">Medicines acting on the respiratory tract</text>
+<rect x="320" y="170" width="14.3" height="22" fill="#2a6f97"/>
+<text x="339.3" y="185">4</text>
+<text x="312" y="215" text-anchor="end">Antiallergics and medicines used in anaphy</text>
+<rect x="320" y="200" width="17.9" height="22" fill="#2a6f97"/>
+<text x="342.9" y="215">5</text>
+<text x="312" y="245" text-anchor="end">Diuretics</text>
+<rect x="320" y="230" width="17.9" height="22" fill="#2a6f97"/>
+<text x="342.9" y="245">5</text>
+<text x="312" y="275" text-anchor="end">Muscle relaxants (peripherally-acting) and</text>
+<rect x="320" y="260" width="17.9" height="22" fill="#2a6f97"/>
+<text x="342.9" y="275">5</text>
+<text x="312" y="305" text-anchor="end">Diagnostic agents</text>
+<rect x="320" y="290" width="21.5" height="22" fill="#2a6f97"/>
+<text x="346.5" y="305">6</text>
+<text x="312" y="335" text-anchor="end">Disinfectants and antiseptics</text>
+<rect x="320" y="320" width="21.5" height="22" fill="#2a6f97"/>
+<text x="346.5" y="335">6</text>
+<text x="312" y="365" text-anchor="end">Gastrointestinal medicines</text>
+<rect x="320" y="350" width="25.1" height="22" fill="#2a6f97"/>
+<text x="350.1" y="365">7</text>
+<text x="312" y="395" text-anchor="end">Solutions correcting water, electrolyte an</text>
+<rect x="320" y="380" width="25.1" height="22" fill="#2a6f97"/>
+<text x="350.1" y="395">7</text>
+<text x="312" y="425" text-anchor="end">Anticonvulsants/antiepileptics</text>
+<rect x="320" y="410" width="28.7" height="22" fill="#2a6f97"/>
+<text x="353.7" y="425">8</text>
+<text x="312" y="455" text-anchor="end">Medicines affecting the blood</text>
+<rect x="320" y="440" width="28.7" height="22" fill="#2a6f97"/>
+<text x="353.7" y="455">8</text>
+<text x="312" y="485" text-anchor="end">Vitamins and minerals</text>
+<rect x="320" y="470" width="32.3" height="22" fill="#2a6f97"/>
+<text x="357.3" y="485">9</text>
+<text x="312" y="515" text-anchor="end">Analgesics, antipyretics, NSAIMs, medicine</text>
+<rect x="320" y="500" width="35.8" height="22" fill="#2a6f97"/>
+<text x="360.8" y="515">10</text>
+<text x="312" y="545" text-anchor="end">Immunologicals</text>
+<rect x="320" y="530" width="35.8" height="22" fill="#2a6f97"/>
+<text x="360.8" y="545">10</text>
+<text x="312" y="575" text-anchor="end">Ophthalmological preparations</text>
+<rect x="320" y="560" width="35.8" height="22" fill="#2a6f97"/>
+<text x="360.8" y="575">10</text>
+<text x="312" y="605" text-anchor="end">Psychotherapeutic medicines</text>
+<rect x="320" y="590" width="39.4" height="22" fill="#2a6f97"/>
+<text x="364.4" y="605">11</text>
+<text x="312" y="635" text-anchor="end">Anaesthetics</text>
+<rect x="320" y="620" width="43.0" height="22" fill="#2a6f97"/>
+<text x="368.0" y="635">12</text>
+<text x="312" y="665" text-anchor="end">Antidotes and other substances used in poi</text>
+<rect x="320" y="650" width="43.0" height="22" fill="#2a6f97"/>
+<text x="368.0" y="665">12</text>
+<text x="312" y="695" text-anchor="end">Hormones, other endocrine medicines and co</text>
+<rect x="320" y="680" width="57.4" height="22" fill="#2a6f97"/>
+<text x="382.4" y="695">16</text>
+<text x="312" y="725" text-anchor="end">Dermatological medicines (topical)</text>
+<rect x="320" y="710" width="71.7" height="22" fill="#2a6f97"/>
+<text x="396.7" y="725">20</text>
+<text x="312" y="755" text-anchor="end">Antineoplastic, immunosuppressives and pal</text>
+<rect x="320" y="740" width="78.9" height="22" fill="#2a6f97"/>
+<text x="403.9" y="755">22</text>
+<text x="312" y="785" text-anchor="end">Cardiovascular medicines</text>
+<rect x="320" y="770" width="89.6" height="22" fill="#2a6f97"/>
+<text x="414.6" y="785">25</text>
+<text x="312" y="815" text-anchor="end">Anti-infective medicines</text>
+<rect x="320" y="800" width="380.0" height="22" fill="#2a6f97"/>
+<text x="705.0" y="815">106</text>
+<text x="510" y="860" text-anchor="middle">Number of monographs</text>
+</svg>

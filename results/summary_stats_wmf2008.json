@@ -1,0 +1,62 @@
+{
+  "dataset": "wmf2008",
+  "title": "WMF 2008 (general)",
+  "n_monographs": 334,
+  "n_sections_with_drugs": 26,
+  "largest_section": "Anti-infective medicines",
+  "largest_section_n": 106,
+  "total_words_in_text_fields": 137297,
+  "median_dose_words": 62.0,
+  "field_completeness": [
+    {
+      "field": "dosage_forms",
+      "filled": 334,
+      "missing": 0,
+      "pct_filled": 100.0
+    },
+    {
+      "field": "uses",
+      "filled": 334,
+      "missing": 0,
+      "pct_filled": 100.0
+    },
+    {
+      "field": "adverse_effects",
+      "filled": 324,
+      "missing": 10,
+      "pct_filled": 97.0
+    },
+    {
+      "field": "precautions",
+      "filled": 322,
+      "missing": 12,
+      "pct_filled": 96.4
+    },
+    {
+      "field": "dose",
+      "filled": 296,
+      "missing": 38,
+      "pct_filled": 88.6
+    },
+    {
+      "field": "contraindications",
+      "filled": 251,
+      "missing": 83,
+      "pct_filled": 75.1
+    },
+    {
+      "field": "description",
+      "filled": 199,
+      "missing": 135,
+      "pct_filled": 59.6
+    }
+  ],
+  "words_per_field": {
+    "description": 4896,
+    "uses": 6509,
+    "contraindications": 4715,
+    "precautions": 18898,
+    "dose": 30160,
+    "adverse_effects": 72119
+  }
+}

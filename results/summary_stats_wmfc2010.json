@@ -1,0 +1,105 @@
+{
+  "dataset": "wmfc2010",
+  "title": "WMFc 2010 (children)",
+  "n_monographs": 310,
+  "n_sections_with_drugs": 27,
+  "largest_section": "Anti-infective medicines",
+  "largest_section_n": 103,
+  "total_words_in_text_fields": 169995,
+  "median_dose_words": 58.5,
+  "field_completeness": [
+    {
+      "field": "indications",
+      "filled": 310,
+      "missing": 0,
+      "pct_filled": 100.0
+    },
+    {
+      "field": "references",
+      "filled": 310,
+      "missing": 0,
+      "pct_filled": 100.0
+    },
+    {
+      "field": "adverse_effects",
+      "filled": 309,
+      "missing": 1,
+      "pct_filled": 99.7
+    },
+    {
+      "field": "renal_impairment",
+      "filled": 302,
+      "missing": 8,
+      "pct_filled": 97.4
+    },
+    {
+      "field": "interactions",
+      "filled": 302,
+      "missing": 8,
+      "pct_filled": 97.4
+    },
+    {
+      "field": "hepatic_impairment",
+      "filled": 299,
+      "missing": 11,
+      "pct_filled": 96.5
+    },
+    {
+      "field": "precautions",
+      "filled": 292,
+      "missing": 18,
+      "pct_filled": 94.2
+    },
+    {
+      "field": "dose",
+      "filled": 287,
+      "missing": 23,
+      "pct_filled": 92.6
+    },
+    {
+      "field": "notes",
+      "filled": 280,
+      "missing": 30,
+      "pct_filled": 90.3
+    },
+    {
+      "field": "dosage_forms",
+      "filled": 278,
+      "missing": 32,
+      "pct_filled": 89.7
+    },
+    {
+      "field": "contraindications",
+      "filled": 255,
+      "missing": 55,
+      "pct_filled": 82.3
+    },
+    {
+      "field": "special_notes",
+      "filled": 202,
+      "missing": 108,
+      "pct_filled": 65.2
+    },
+    {
+      "field": "warnings",
+      "filled": 139,
+      "missing": 171,
+      "pct_filled": 44.8
+    }
+  ],
+  "words_per_field": {
+    "special_notes": 9896,
+    "warnings": 6428,
+    "indications": 3627,
+    "contraindications": 3704,
+    "precautions": 13410,
+    "dose": 26793,
+    "renal_impairment": 3278,
+    "hepatic_impairment": 2380,
+    "adverse_effects": 19210,
+    "interactions": 24990,
+    "notes": 17098,
+    "references": 39181
+  },
+  "n_unique_atc": 283
+}

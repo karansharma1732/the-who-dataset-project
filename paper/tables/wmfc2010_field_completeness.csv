@@ -1,0 +1,14 @@
+field,filled,missing,pct_filled
+indications,310,0,100.0
+references,310,0,100.0
+adverse_effects,309,1,99.7
+renal_impairment,302,8,97.4
+interactions,302,8,97.4
+hepatic_impairment,299,11,96.5
+precautions,292,18,94.2
+dose,287,23,92.6
+notes,280,30,90.3
+dosage_forms,278,32,89.7
+contraindications,255,55,82.3
+special_notes,202,108,65.2
+warnings,139,171,44.8

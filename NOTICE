@@ -1,0 +1,46 @@
+WMFc-2010 dataset — Attribution and Licensing Notice
+=====================================================
+
+This repository is DUAL-LICENSED.
+
+1. ORIGINAL CODE (src/) and original documentation/figures authored here
+   -------------------------------------------------------------------
+   Licensed under the MIT License (see LICENSE).
+
+2. THE DATASET and the WHO SOURCE PDF
+   ----------------------------------
+   data/raw/WMFc_2010.pdf, data/interim/**, data/processed/** contain or adapt
+   verbatim text from a World Health Organization publication and are therefore
+   licensed under:
+
+       Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO
+       (CC BY-NC-SA 3.0 IGO)
+       https://creativecommons.org/licenses/by-nc-sa/3.0/igo/
+
+   You may copy, redistribute and adapt this material for NON-COMMERCIAL
+   purposes, provided you attribute WHO and license your adaptation under the
+   same licence (ShareAlike).
+
+SUGGESTED CITATION (source)
+---------------------------
+World Health Organization. WHO Model Formulary for Children 2010. Geneva:
+World Health Organization; 2010. Licence: CC BY-NC-SA 3.0 IGO.
+https://iris.who.int/handle/10665/44309
+
+ADAPTATION DISCLAIMER (required)
+--------------------------------
+This dataset is an adaptation of an original work by the World Health
+Organization (WHO): WHO Model Formulary for Children 2010 (Geneva: WHO; 2010;
+CC BY-NC-SA 3.0 IGO). Views and opinions expressed in the adaptation are the
+sole responsibility of the author(s) of the adaptation and are not endorsed by
+WHO. WHO is not responsible for the content or accuracy of this adaptation.
+
+ADDITIONAL TERMS (per the IGO licence)
+--------------------------------------
+- No suggestion of WHO endorsement of any organization, product or service.
+- The WHO logo may not be used.
+- Third-party material within the work may require separate permission.
+- Disputes under the licence are handled per WIPO mediation rules.
+
+For uses beyond the licence (including commercial use): permissions@who.int
+See docs/COPYRIGHT.md for full detail.

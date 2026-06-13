@@ -1,0 +1,13 @@
+# Normalise text line endings across platforms; treat binaries explicitly.
+* text=auto eol=lf
+
+*.pdf binary
+*.png binary
+
+*.json   text
+*.jsonl  text
+*.csv    text
+*.svg    text
+*.md     text
+*.bib    text
+*.py     text

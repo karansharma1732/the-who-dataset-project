@@ -1,0 +1,31 @@
+# ---------------------------------------------------------------------------
+# LICENSING: the WHO sources are CC BY-NC-SA 3.0 IGO, so the datasets and PDFs
+# CAN be committed and pushed publicly (non-commercial, with attribution +
+# ShareAlike). They are intentionally TRACKED so the repo is self-contained.
+# Keep the NOTICE/attribution with them. See docs/COPYRIGHT.md.
+# ---------------------------------------------------------------------------
+
+# Regenerable intermediate artifacts (rebuilt by src/01_extract_text.py).
+data/interim/
+
+# Python
+__pycache__/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / paper artifacts
+*.aux
+*.log
+*.out
+*.pdf.bak
